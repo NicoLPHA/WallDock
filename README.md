@@ -8,14 +8,14 @@ Les fonctionnalités Pro (wake words, intercom, écran distant, kiosque complet�
 *Turn your Android tablet into a Home Assistant wall panel with the built-in Jarvis voice assistant. [English below](#english).*
 
 [![Dernière version gratuite](https://img.shields.io/github/v/release/psycho1807/WallDock?label=WallDock%20gratuit&color=0ea5e9)](https://github.com/psycho1807/WallDock/releases/latest)
-[![Version Pro](https://img.shields.io/badge/WallDock%20Pro-0.18.0--pro-2563eb)](https://github.com/psycho1807/WallDock-Pro-Releases/releases/latest)
+[![Version Pro](https://img.shields.io/github/v/release/psycho1807/WallDock-Pro-Releases?label=WallDock%20Pro&color=2563eb)](https://github.com/psycho1807/WallDock-Pro-Releases/releases/latest)
 [![Licence GPL-3.0](https://img.shields.io/badge/licence-GPL--3.0-64748b)](LICENSE)
 
 **[Télécharger WallDock gratuit](https://github.com/psycho1807/WallDock/releases/latest)** · **[Découvrir WallDock Pro](#walldock-pro)** · **[Installer avec Obtainium](#installation)** · **[Soutenir le projet](#soutenir-le-projet)**
 
 WallDock est une application Android pensée pour **Home Assistant**, avec kiosque plein écran, intégration native chiffrée, assistant vocal Jarvis, gestion d'écran et commandes depuis HA. La version gratuite reste libre et utilisable sans licence Pro.
 
-> **Versions publiées vérifiées le 15 novembre 2026 :** WallDock gratuit **0.17.2** et WallDock Pro **0.18.0-pro**. Les versions peuvent évoluer ; utilisez les liens « dernière version » ci-dessus.
+> **Versions publiées vérifiées le 13 décembre 2026 :** WallDock gratuit **0.17.3** et WallDock Pro **0.19.4-pro**. Les versions peuvent évoluer ; utilisez les liens « dernière version » ci-dessus.
 
 ---
 
@@ -133,11 +133,13 @@ En résumé : si vous voulez un écran mural Home Assistant avec un assistant vo
 
 *Visuel promotionnel illustratif de l'édition Pro. L'interface réelle dépend de votre configuration Home Assistant.*
 
-**[Télécharger WallDock Pro 0.18.0](https://github.com/psycho1807/WallDock-Pro-Releases/releases/latest)** · **[Voir les nouveautés et les captures](https://github.com/psycho1807/WallDock-Pro-Releases)**
+**[Télécharger WallDock Pro 0.19.4](https://github.com/psycho1807/WallDock-Pro-Releases/releases/latest)** · **[Voir les nouveautés et les captures](https://github.com/psycho1807/WallDock-Pro-Releases)**
 
-La version Pro 0.18.0 ajoute notamment **SmartFlow Daily** (affichage contextuel matin, jour, soirée et nuit), des **salutations personnalisées avec reconnaissance faciale locale** et des options de **voix française Android pour Jarvis**. Ces nouveautés sont propres à la version Pro, et certaines dépendent de la caméra, des autorisations et des entités disponibles dans Home Assistant.
+**Nouveau en 0.19.4 : la visio depuis le téléphone.** Depuis Home Assistant, appelez une tablette en vidéo, même à distance. Elle sonne, et la caméra et le micro ne s'ouvrent qu'après **Décrocher**. Il faut Home Assistant en https, un compte administrateur et une carte à installer une fois : **[mode d'emploi](https://github.com/psycho1807/WallDock-Pro-Releases#installer-la-carte-dappel--install-the-call-card)**.
 
-Une version **Pro** ajoute : mots de réveil au choix et mot personnalisé, interphone entre tablettes, écran de la tablette en direct dans Home Assistant (voir et toucher), kiosque verrouillé, administration à distance (page web + API REST), MQTT, onglets et lecteur PDF.
+La version Pro propose aussi **SmartFlow Daily** (affichage contextuel matin, jour, soirée et nuit), des **salutations personnalisées avec reconnaissance faciale locale** et des options de **voix française Android pour Jarvis**. Certaines fonctions dépendent de la caméra, des autorisations et des entités disponibles dans Home Assistant.
+
+Une version **Pro** ajoute : mots de réveil au choix et mot personnalisé, appel vidéo depuis le téléphone, interphone entre tablettes, écran de la tablette en direct dans Home Assistant (voir et toucher), kiosque verrouillé, administration à distance (page web + API REST), MQTT, onglets et lecteur PDF.
 
 - 📦 **Télécharger** : [WallDock-Pro-Releases](https://github.com/psycho1807/WallDock-Pro-Releases/releases/latest) — **3 jours d'essai gratuit**, sans rien payer.
 - 🔑 **Licence** (achat unique, 6,99 €, 1 clé = 3 tablettes) : [becasseau.gumroad.com/l/walldock-pro](https://becasseau.gumroad.com/l/walldock-pro)
@@ -190,7 +192,7 @@ Install the latest APK from [Releases](https://github.com/psycho1807/WallDock/re
 
  The app UI is available in English and French (it follows the tablet language).
 
-**WallDock Pro 0.18.0** also features SmartFlow Daily, on-device face-recognition greetings and optional Android French voice settings for Jarvis. It adds wake word choice and a custom wake word, intercom between tablets, the live tablet screen in Home Assistant (view and touch), locked kiosk, remote admin page + REST API, MQTT, tabs and PDF viewer. [Download](https://github.com/psycho1807/WallDock-Pro-Releases/releases/latest) (3-day free trial) · [Licence key](https://becasseau.gumroad.com/l/walldock-pro) (one-time €6.99, 3 tablets).
+**WallDock Pro 0.19.4** adds video calls from your phone to a wall tablet through Home Assistant ([how to install](https://github.com/psycho1807/WallDock-Pro-Releases#installer-la-carte-dappel--install-the-call-card)). It also features SmartFlow Daily, on-device face-recognition greetings and optional Android French voice settings for Jarvis. It adds wake word choice and a custom wake word, intercom between tablets, the live tablet screen in Home Assistant (view and touch), locked kiosk, remote admin page + REST API, MQTT, tabs and PDF viewer. [Download](https://github.com/psycho1807/WallDock-Pro-Releases/releases/latest) (3-day free trial) · [Licence key](https://becasseau.gumroad.com/l/walldock-pro) (one-time €6.99, 3 tablets).
 
 **Jarvis on your phone:** the [Jarvis card](https://github.com/psycho1807/jarvis-card) brings WallDock's animated ring to any Home Assistant dashboard — tap, speak, and Jarvis answers out loud, in the Companion app (iPhone/Android) or a browser. Install it from HACS / Marketplace as a custom repository (type *Dashboard*).
 
